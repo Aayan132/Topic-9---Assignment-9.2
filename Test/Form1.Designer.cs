@@ -146,7 +146,7 @@
             this.Controls.Add(this.btnsubtraction);
             this.Controls.Add(this.btnaddition);
             this.Name = "Form1";
-            this.Text = "Form1";
+            this.Text = "Calculator";
             this.ResumeLayout(false);
             this.PerformLayout();
 
